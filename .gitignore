@@ -1,0 +1,23 @@
+# IBM i specific
+*.SAVF
+*.LIB
+*.SRVPGM
+*.PGM
+*.MODULE
+
+# Logs
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*~

@@ -1,0 +1,52 @@
+     A*=====================================================================
+     A* Physical File: CUSTMAST (Customer Master)
+     A* Description: Customer master file with customer information
+     A* Created: 2026-03-06
+     A*=====================================================================
+     A          R CUSTREC                  TEXT('Customer Record')
+     A*
+     A* Customer Identification
+     A            CUSTID        10A         COLHDG('Customer' 'ID')
+     A                                      TEXT('Customer ID')
+     A*
+     A* Customer Name
+     A            CUSTNAME      50A         COLHDG('Customer' 'Name')
+     A                                      TEXT('Customer Name')
+     A*
+     A* Address Information
+     A            ADDR1         50A         COLHDG('Address' 'Line 1')
+     A                                      TEXT('Address Line 1')
+     A            ADDR2         50A         COLHDG('Address' 'Line 2')
+     A                                      TEXT('Address Line 2')
+     A            CITY          30A         COLHDG('City')
+     A                                      TEXT('City')
+     A            STATE          2A         COLHDG('State')
+     A                                      TEXT('State Code')
+     A            ZIP           10A         COLHDG('ZIP' 'Code')
+     A                                      TEXT('ZIP/Postal Code')
+     A*
+     A* Contact Information
+     A            PHONE         15A         COLHDG('Phone' 'Number')
+     A                                      TEXT('Phone Number')
+     A            EMAIL         60A         COLHDG('Email' 'Address')
+     A                                      TEXT('Email Address')
+     A*
+     A* Financial Information
+     A            BALANCE       15P 2       COLHDG('Account' 'Balance')
+     A                                      TEXT('Account Balance')
+     A            CREDITLMT     15P 2       COLHDG('Credit' 'Limit')
+     A                                      TEXT('Credit Limit')
+     A*
+     A* Status and Dates
+     A            STATUS         1A         COLHDG('Status')
+     A                                      TEXT('Customer Status')
+     A                                      VALUES('A' 'I' 'S')
+     A            LASTORDER      8S 0       COLHDG('Last Order' 'Date')
+     A                                      TEXT('Last Order Date YYYYMMDD')
+     A            CREATEDT       8S 0       COLHDG('Create' 'Date')
+     A                                      TEXT('Create Date YYYYMMDD')
+     A            UPDATEDT       8S 0       COLHDG('Update' 'Date')
+     A                                      TEXT('Last Update Date YYYYMMDD')
+     A*
+     A* Key Field
+     A          K CUSTID
